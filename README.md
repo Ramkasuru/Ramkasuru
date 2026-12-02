@@ -21,19 +21,20 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
-- **OpenAI**: [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) (Nov 30, 2026)
-- **Hugging Face**: [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) (Nov 30, 2026)
+- **OpenAI**: [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) (Dec 01, 2026)
+- **Google DeepMind**: [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (Dec 01, 2026)
+- **Hugging Face**: [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) (Dec 01, 2026)
 - **Google Research**: [Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/) (Nov 30, 2026)
-- **Berkeley BAIR**: [BAIR at CoRL 2026](http://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/) (Nov 09, 2026)
+- **Berkeley BAIR**: [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) (Dec 02, 2026)
 <!--LAB_BLOGS:END-->
 
 *A daily pull from OpenAI, Google DeepMind, Hugging Face, Google Research, and Berkeley BAIR. Auto-updated by a scheduled GitHub Action, see `scripts/update_readme.py`.*
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "AI is the new electricity."
+> "The hottest new programming language is English."
 >
-> **Andrew Ng**, 2016
+> **Andrej Karpathy**, January 2023
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:

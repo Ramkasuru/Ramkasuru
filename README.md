@@ -21,19 +21,20 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
-- **OpenAI**: [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) (Dec 04, 2026)
+- **OpenAI**: [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) (Dec 05, 2026)
+- **Google DeepMind**: [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (Dec 01, 2026)
 - **Hugging Face**: [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (Dec 04, 2026)
 - **Google Research**: [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) (Dec 04, 2026)
-- **Berkeley BAIR**: [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) (Dec 02, 2026)
+- **Berkeley BAIR**: [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/) (Dec 05, 2026)
 <!--LAB_BLOGS:END-->
 
 *A daily pull from OpenAI, Google DeepMind, Hugging Face, Google Research, and Berkeley BAIR. Auto-updated by a scheduled GitHub Action, see `scripts/update_readme.py`.*
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "If intelligence is a cake, the bulk of the cake is unsupervised learning, the icing on the cake is supervised learning, and the cherry on the cake is reinforcement learning."
+> "I believe in human-centered AI to benefit people in positive and benevolent ways."
 >
-> **Yann LeCun**, NeurIPS, 2016
+> **Fei-Fei Li**, Stanford HAI
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:

@@ -23,7 +23,7 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 <!--LAB_BLOGS:START-->
 - **OpenAI**: [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) (Dec 05, 2026)
 - **Google DeepMind**: [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (Dec 01, 2026)
-- **Hugging Face**: [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (Dec 04, 2026)
+- **Hugging Face**: [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) (Dec 07, 2026)
 - **Google Research**: [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) (Dec 04, 2026)
 - **Berkeley BAIR**: [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/) (Dec 05, 2026)
 <!--LAB_BLOGS:END-->
@@ -32,9 +32,9 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "We can only see a short distance ahead, but we can see plenty there that needs to be done."
+> "The hottest new programming language is English."
 >
-> **Alan Turing**, Computing Machinery and Intelligence, 1950
+> **Andrej Karpathy**, January 2023
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:

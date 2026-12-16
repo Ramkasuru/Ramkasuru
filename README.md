@@ -21,9 +21,8 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
-- **OpenAI**: [The judgement bubble](https://openai.com/index/the-judgement-bubble) (Dec 15, 2026)
-- **Google DeepMind**: [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (Dec 15, 2026)
-- **Hugging Face**: [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) (Dec 15, 2026)
+- **OpenAI**: [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) (Dec 16, 2026)
+- **Hugging Face**: [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) (Dec 16, 2026)
 - **Google Research**: [Google Research 2026: Asking bold questions, accelerating breakthroughs](https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/) (Dec 15, 2026)
 - **Berkeley BAIR**: [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/) (Dec 14, 2026)
 <!--LAB_BLOGS:END-->

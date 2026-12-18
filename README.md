@@ -21,10 +21,10 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
-- **OpenAI**: [Global post-election report](https://openai.com/index/global-post-election-report) (Dec 17, 2026)
+- **OpenAI**: [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) (Dec 18, 2026)
 - **Google DeepMind**: [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (Dec 16, 2026)
-- **Hugging Face**: [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (Dec 17, 2026)
-- **Google Research**: [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/) (Dec 16, 2026)
+- **Hugging Face**: [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) (Dec 18, 2026)
+- **Google Research**: [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/) (Dec 18, 2026)
 - **Berkeley BAIR**: [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/) (Dec 14, 2026)
 <!--LAB_BLOGS:END-->
 
@@ -32,9 +32,9 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "I believe in human-centered AI to benefit people in positive and benevolent ways."
+> "We can only see a short distance ahead, but we can see plenty there that needs to be done."
 >
-> **Fei-Fei Li**, Stanford HAI
+> **Alan Turing**, Computing Machinery and Intelligence, 1950
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:

@@ -21,9 +21,8 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
-- **OpenAI**: [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) (Dec 18, 2026)
-- **Google DeepMind**: [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (Dec 16, 2026)
-- **Hugging Face**: [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) (Dec 18, 2026)
+- **OpenAI**: [Introducing OpenAI Voyager](https://openai.com/index/voyager) (Dec 21, 2026)
+- **Hugging Face**: [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (Dec 21, 2026)
 - **Google Research**: [Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) (Dec 18, 2026)
 - **Berkeley BAIR**: [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/) (Dec 14, 2026)
 <!--LAB_BLOGS:END-->
@@ -32,9 +31,9 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "The hottest new programming language is English."
+> "I believe AI is going to be the most beneficial technology ever created, but only if we apply it in the right way and build it in the right way."
 >
-> **Andrej Karpathy**, January 2023
+> **Demis Hassabis**, September 2024
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:

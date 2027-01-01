@@ -22,8 +22,7 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 # 📰 Latest From the Labs
 <!--LAB_BLOGS:START-->
 - **OpenAI**: [Animating worlds](https://openai.com/index/animating-worlds) (Dec 23, 2026)
-- **Google DeepMind**: [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Dec 27, 2026)
-- **Hugging Face**: [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (Dec 30, 2026)
+- **Hugging Face**: [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (Dec 31, 2026)
 - **Google Research**: [Transforming raw NMR spectra into precise molecular structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/) (Dec 23, 2026)
 - **Berkeley BAIR**: [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/) (Dec 21, 2026)
 <!--LAB_BLOGS:END-->
@@ -32,9 +31,9 @@ I'm looking for full-time roles in applied AI, ML and evaluation from January 20
 
 ### 💬 Quote I'm Sitting With
 <!--AI_QUOTE:START-->
-> "AI is the new electricity."
+> "The hottest new programming language is English."
 >
-> **Andrew Ng**, 2016
+> **Andrej Karpathy**, January 2023
 <!--AI_QUOTE:END-->
 
 # 📊 GitHub Stats:
